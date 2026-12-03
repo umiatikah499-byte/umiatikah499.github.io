@@ -1,12 +1,40 @@
-<!DOCTYPE html>
-<html>
-<head>
-    <title>Website Pertamaku</title>
-</head>
-<body>
+<!DOCTYPE html> 
+<html> 
+<head> 
+    <title>My First Website</title> 
+</head> 
+<body> 
 
-    <h1>Halo, Dunia!</h1>
-    <p>Selamat datang di website pertamaku.</p>
+    <h1>Welcome to My Website</h1> 
 
-</body>
+    <p> 
+       Hello! My name is Atika. 
+       I am learning web development. 
+    </p> 
+
+    <h2>My Interests</h2> 
+
+    <ul> 
+        <li>Programming</li> 
+        <li>Reading</li> 
+        <li>Music</li> 
+    </ul> 
+
+    <h2>My Favorite Website</h2> 
+
+    <a href="https://youtu.be/79v2PlAOQ8I?si=u7oqoJ5SWj4xwsnp"> 
+         Visit Youtube 
+    </a> 
+
+    <h2>My Photo</h2> 
+
+    <img src="https://drive.google.com/file/d/1EDPmnqZVezY3kg1Xs5-kU9SwgfDYoSsP/view?usp=drive_link" 
+         alt="My profile photo"> 
+
+    <h2>Contact Me</h2> 
+
+    <input type="text" placeholder="Your name"> 
+    <button>Submit</button> 
+
+</body> 
 </html>
